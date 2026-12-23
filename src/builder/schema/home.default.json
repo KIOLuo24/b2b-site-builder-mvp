@@ -1,0 +1,217 @@
+{
+  "pageKey": "home",
+  "global": {
+    "brand": "Shenzhen Smart Tech",
+    "theme": "ocean",
+    "logoPc": "",
+    "logoMobile": "",
+    "favicon": "",
+    "showHeader": true,
+    "showFooter": true,
+    "navLinks": [
+      { "text": "Products", "link": "products" },
+      { "text": "Why Us", "link": "why-us" },
+      { "text": "About", "link": "about" },
+      { "text": "Contact", "link": "contact" }
+    ],
+    "headerCtaText": "Get a Quote",
+    "headerCtaLink": "contact",
+    "whatsapp": "8613800138000",
+    "footerText": "Shenzhen-based manufacturer of waterproof TWS earbuds and Bluetooth audio. 15 years of OEM/ODM experience serving B2B buyers worldwide.",
+    "footerLinks": [
+      { "text": "Products", "link": "#products" },
+      { "text": "About Us", "link": "#about" },
+      { "text": "Contact", "link": "#contact" }
+    ],
+    "copyright": "All rights reserved.",
+    "seoTitle": "Waterproof TWS Earbuds Manufacturer | OEM/ODM",
+    "seoDescription": "15 years experience manufacturing IPX7 waterproof TWS earbuds. OEM/ODM, CE/FCC/RoHS certified, low MOQ.",
+    "seoKeywords": "TWS earbuds manufacturer, waterproof bluetooth earbuds, OEM ODM earbuds, China audio factory",
+    "ogImage": "",
+    "lang": "en"
+  },
+  "blocks": [
+    {
+      "id": "hero_1",
+      "type": "heroCarousel",
+      "visible": true,
+      "settings": {
+        "autoplay": true,
+        "interval": 5,
+        "slides": [
+          {
+            "heading": "Professional TWS Wireless Earbuds Manufacturer",
+            "headingTag": "h1",
+            "headingSize": "display",
+            "subtitle": "15 Years Experience, OEM/ODM Services, IPX7 Waterproof, CE/FCC/RoHS Certified. Built for Global B2B Buyers.",
+            "ctaText": "Get a Quote",
+            "ctaLink": "#contact",
+            "align": "left",
+            "imagePc": "",
+            "imageMobile": ""
+          },
+          {
+            "heading": "Custom OEM/ODM Audio Solutions at Scale",
+            "headingTag": "h2",
+            "headingSize": "xl",
+            "subtitle": "Low MOQ, fast sampling and on-time delivery for distributors, brands and importers worldwide.",
+            "ctaText": "Contact Sales",
+            "ctaLink": "#contact",
+            "align": "left",
+            "imagePc": "",
+            "imageMobile": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "facts_1",
+      "type": "factsGrid",
+      "visible": true,
+      "settings": {
+        "title": "Why Choose Us",
+        "headingTag": "h2",
+        "headingSize": "lg",
+        "items": [
+          { "value": "15+", "label": "Years Manufacturing Experience" },
+          { "value": "50+", "label": "Countries Exported" },
+          { "value": "CE/FCC", "label": "RoHS & ISO9001 Certified" },
+          { "value": "500", "label": "Flexible MOQ (pcs)" }
+        ]
+      }
+    },
+    {
+      "id": "about_1",
+      "type": "aboutSplit",
+      "visible": true,
+      "settings": {
+        "title": "About Our Factory",
+        "headingTag": "h2",
+        "headingSize": "lg",
+        "body": "We are a Shenzhen-based manufacturer specializing in waterproof TWS earbuds and Bluetooth audio products. With 15 years of experience, we provide end-to-end OEM/ODM services from industrial design to mass production, helping global B2B partners bring reliable products to market.",
+        "bullets": [
+          "In-house R&D and 8 production lines",
+          "Strict QC with 100% aging test",
+          "OEM/ODM branding, packaging and firmware support"
+        ],
+        "imagePosition": "left",
+        "imagePc": "",
+        "imageMobile": ""
+      }
+    },
+    {
+      "id": "services_1",
+      "type": "servicesGrid",
+      "visible": true,
+      "settings": {
+        "title": "Our Products",
+        "headingTag": "h2",
+        "headingSize": "lg",
+        "items": [
+          {
+            "title": "Waterproof TWS Earbuds",
+            "desc": "IPX7 waterproof rating, Bluetooth 5.3, ANC optional, custom logo and color.",
+            "buttonText": "Get a Quote",
+            "buttonLink": "#contact",
+            "imagePc": "",
+            "imageMobile": ""
+          },
+          {
+            "title": "Gaming Low-Latency Earbuds",
+            "desc": "45ms ultra-low latency, dual-device connection, OEM/ODM supported.",
+            "buttonText": "Get a Quote",
+            "buttonLink": "#contact",
+            "imagePc": "",
+            "imageMobile": ""
+          },
+          {
+            "title": "Custom Audio Solutions",
+            "desc": "From ID design and tooling to mass production with CE/FCC/RoHS compliance.",
+            "buttonText": "Contact Sales",
+            "buttonLink": "#contact",
+            "imagePc": "",
+            "imageMobile": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "process_1",
+      "type": "processSteps",
+      "visible": true,
+      "settings": {
+        "title": "How We Work",
+        "headingTag": "h2",
+        "headingSize": "lg",
+        "steps": [
+          { "title": "Inquiry", "desc": "Send your specs, target quantity and requirements." },
+          { "title": "Quotation & Sample", "desc": "We quote within 24h and arrange samples in 5-7 days." },
+          { "title": "Production", "desc": "Mass production with strict QC and 100% aging test." },
+          { "title": "Delivery", "desc": "On-time shipment with full export documents." }
+        ]
+      }
+    },
+    {
+      "id": "testimonials_1",
+      "type": "testimonials",
+      "visible": true,
+      "settings": {
+        "title": "What Our Clients Say",
+        "headingTag": "h2",
+        "headingSize": "lg",
+        "items": [
+          { "quote": "Reliable quality and fast sampling. Our private-label order shipped on time.", "author": "Daniel K.", "company": "EuroAudio GmbH, Germany" },
+          { "quote": "Great OEM support and responsive communication across time zones.", "author": "Michael R.", "company": "NorthStar Distributing, USA" }
+        ]
+      }
+    },
+    {
+      "id": "logos_1",
+      "type": "logoStrip",
+      "visible": true,
+      "settings": {
+        "title": "Certifications & Partners",
+        "headingTag": "h3",
+        "headingSize": "md",
+        "items": [
+          { "name": "CE", "imagePc": "", "imageMobile": "" },
+          { "name": "FCC", "imagePc": "", "imageMobile": "" },
+          { "name": "RoHS", "imagePc": "", "imageMobile": "" },
+          { "name": "ISO9001", "imagePc": "", "imageMobile": "" }
+        ]
+      }
+    },
+    {
+      "id": "faq_1",
+      "type": "faqAccordion",
+      "visible": true,
+      "settings": {
+        "title": "Frequently Asked Questions",
+        "headingTag": "h2",
+        "headingSize": "lg",
+        "items": [
+          { "q": "What is your MOQ?", "a": "Our standard MOQ is 500 pcs, negotiable for OEM/ODM projects." },
+          { "q": "Can you customize logo and packaging?", "a": "Yes, we provide full OEM/ODM services including logo, color, packaging and firmware." },
+          { "q": "What certifications do your products have?", "a": "CE, FCC, RoHS and ISO9001. Additional reports available on request." },
+          { "q": "How long is the lead time?", "a": "Samples in 5-7 working days; mass production 20-30 days depending on quantity." }
+        ]
+      }
+    },
+    {
+      "id": "cta_1",
+      "type": "ctaForm",
+      "visible": true,
+      "settings": {
+        "title": "Get a Quote",
+        "headingTag": "h2",
+        "headingSize": "lg",
+        "subtitle": "Tell us your requirements and we will reply within 24 hours.",
+        "submitText": "Send Inquiry",
+        "successText": "Thank you! We will contact you shortly.",
+        "fields": ["Name", "Email", "Phone", "Message"],
+        "imagePc": "",
+        "imageMobile": ""
+      }
+    }
+  ]
+}

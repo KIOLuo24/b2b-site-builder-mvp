@@ -1,0 +1,308 @@
+{
+  "products": {
+    "label": "Products",
+    "global": {
+      "seoTitle": "Waterproof TWS Earbuds & Audio Products | OEM/ODM",
+      "seoDescription": "Explore our IPX7 waterproof TWS earbuds, gaming earbuds and custom audio solutions. OEM/ODM, CE/FCC/RoHS certified, low MOQ.",
+      "seoKeywords": "TWS earbuds products, waterproof bluetooth earbuds, gaming earbuds, OEM audio",
+      "ogImage": "",
+      "lang": "en"
+    },
+    "blocks": [
+      {
+        "id": "products_hero",
+        "type": "heroCarousel",
+        "visible": true,
+        "settings": {
+          "autoplay": false,
+          "interval": 5,
+          "slides": [
+            {
+              "heading": "Our Products",
+              "headingTag": "h1",
+              "headingSize": "xl",
+              "subtitle": "Waterproof TWS, gaming and custom audio solutions built to your specification.",
+              "ctaText": "Get a Quote",
+              "ctaLink": "#contact",
+              "align": "left",
+              "imagePc": "",
+              "imageMobile": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "products_grid",
+        "type": "servicesGrid",
+        "visible": true,
+        "settings": {
+          "title": "Product Lines",
+          "headingTag": "h2",
+          "headingSize": "lg",
+          "items": [
+            { "title": "Waterproof TWS Earbuds", "desc": "IPX7 waterproof, Bluetooth 5.3, ANC optional, custom logo and color.", "buttonText": "Get a Quote", "buttonLink": "#contact", "imagePc": "", "imageMobile": "" },
+            { "title": "Gaming Low-Latency Earbuds", "desc": "45ms ultra-low latency, dual-device connection, OEM/ODM supported.", "buttonText": "Get a Quote", "buttonLink": "#contact", "imagePc": "", "imageMobile": "" },
+            { "title": "Custom Audio Solutions", "desc": "From ID design and tooling to mass production with CE/FCC/RoHS compliance.", "buttonText": "Contact Sales", "buttonLink": "#contact", "imagePc": "", "imageMobile": "" }
+          ]
+        }
+      },
+      {
+        "id": "products_faq",
+        "type": "faqAccordion",
+        "visible": true,
+        "settings": {
+          "title": "Product FAQ",
+          "headingTag": "h2",
+          "headingSize": "lg",
+          "items": [
+            { "q": "What is your MOQ?", "a": "Standard MOQ is 500 pcs, negotiable for OEM/ODM projects." },
+            { "q": "Can you customize logo and packaging?", "a": "Yes, full OEM/ODM including logo, color, packaging and firmware." }
+          ]
+        }
+      },
+      {
+        "id": "products_cta",
+        "type": "ctaForm",
+        "visible": true,
+        "settings": {
+          "title": "Request a Product Quotation",
+          "headingTag": "h2",
+          "headingSize": "lg",
+          "subtitle": "Tell us the model and quantity you need.",
+          "submitText": "Send Inquiry",
+          "successText": "Thank you! We will contact you shortly.",
+          "fields": ["Name", "Email", "Phone", "Message"],
+          "imagePc": "",
+          "imageMobile": ""
+        }
+      }
+    ]
+  },
+  "why-us": {
+    "label": "Why Us",
+    "global": {
+      "seoTitle": "Why Choose Our Factory | 15 Years OEM/ODM",
+      "seoDescription": "15 years of manufacturing experience, 8 production lines, strict QC and global certifications. Discover why B2B buyers choose us.",
+      "seoKeywords": "China earbuds factory, OEM ODM manufacturer, QC certified supplier",
+      "ogImage": "",
+      "lang": "en"
+    },
+    "blocks": [
+      {
+        "id": "why_hero",
+        "type": "heroCarousel",
+        "visible": true,
+        "settings": {
+          "autoplay": false,
+          "interval": 5,
+          "slides": [
+            {
+              "heading": "Why Choose Us",
+              "headingTag": "h1",
+              "headingSize": "xl",
+              "subtitle": "15 years of expertise, in-house R&D and reliable delivery for global B2B partners.",
+              "ctaText": "Contact Sales",
+              "ctaLink": "#contact",
+              "align": "left",
+              "imagePc": "",
+              "imageMobile": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "why_facts",
+        "type": "factsGrid",
+        "visible": true,
+        "settings": {
+          "title": "Our Strength in Numbers",
+          "headingTag": "h2",
+          "headingSize": "lg",
+          "items": [
+            { "value": "15+", "label": "Years Experience" },
+            { "value": "50+", "label": "Countries Exported" },
+            { "value": "8", "label": "Production Lines" },
+            { "value": "CE/FCC", "label": "RoHS & ISO9001" }
+          ]
+        }
+      },
+      {
+        "id": "why_process",
+        "type": "processSteps",
+        "visible": true,
+        "settings": {
+          "title": "How We Work",
+          "headingTag": "h2",
+          "headingSize": "lg",
+          "steps": [
+            { "title": "Inquiry", "desc": "Send your specs and requirements." },
+            { "title": "Quotation & Sample", "desc": "Quote within 24h, samples in 5-7 days." },
+            { "title": "Production", "desc": "Strict QC and 100% aging test." },
+            { "title": "Delivery", "desc": "On-time shipment with full documents." }
+          ]
+        }
+      },
+      {
+        "id": "why_testimonials",
+        "type": "testimonials",
+        "visible": true,
+        "settings": {
+          "title": "What Our Clients Say",
+          "headingTag": "h2",
+          "headingSize": "lg",
+          "items": [
+            { "quote": "Reliable quality and fast sampling. Our private-label order shipped on time.", "author": "Daniel K.", "company": "EuroAudio GmbH, Germany" },
+            { "quote": "Great OEM support and responsive communication across time zones.", "author": "Michael R.", "company": "NorthStar Distributing, USA" }
+          ]
+        }
+      },
+      {
+        "id": "why_logos",
+        "type": "logoStrip",
+        "visible": true,
+        "settings": {
+          "title": "Certifications & Partners",
+          "headingTag": "h3",
+          "headingSize": "md",
+          "items": [
+            { "name": "CE", "imagePc": "", "imageMobile": "" },
+            { "name": "FCC", "imagePc": "", "imageMobile": "" },
+            { "name": "RoHS", "imagePc": "", "imageMobile": "" },
+            { "name": "ISO9001", "imagePc": "", "imageMobile": "" }
+          ]
+        }
+      },
+      {
+        "id": "why_cta",
+        "type": "ctaForm",
+        "visible": true,
+        "settings": {
+          "title": "Start Your Project",
+          "headingTag": "h2",
+          "headingSize": "lg",
+          "subtitle": "Let us quote your next order.",
+          "submitText": "Send Inquiry",
+          "successText": "Thank you! We will contact you shortly.",
+          "fields": ["Name", "Email", "Phone", "Message"],
+          "imagePc": "",
+          "imageMobile": ""
+        }
+      }
+    ]
+  },
+  "about": {
+    "label": "About Us",
+    "global": {
+      "seoTitle": "About Us | Shenzhen Audio Manufacturer",
+      "seoDescription": "Learn about our Shenzhen factory, R&D capabilities and 15 years of OEM/ODM experience in waterproof TWS earbuds.",
+      "seoKeywords": "about our factory, Shenzhen audio manufacturer, OEM ODM",
+      "ogImage": "",
+      "lang": "en"
+    },
+    "blocks": [
+      {
+        "id": "about_hero",
+        "type": "heroCarousel",
+        "visible": true,
+        "settings": {
+          "autoplay": false,
+          "interval": 5,
+          "slides": [
+            {
+              "heading": "About Our Factory",
+              "headingTag": "h1",
+              "headingSize": "xl",
+              "subtitle": "15 years dedicated to Bluetooth audio manufacturing.",
+              "ctaText": "Get a Quote",
+              "ctaLink": "#contact",
+              "align": "left",
+              "imagePc": "",
+              "imageMobile": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "about_split",
+        "type": "aboutSplit",
+        "visible": true,
+        "settings": {
+          "title": "Built for Global B2B Partners",
+          "headingTag": "h2",
+          "headingSize": "lg",
+          "body": "We are a Shenzhen-based manufacturer specializing in waterproof TWS earbuds and Bluetooth audio products, providing end-to-end OEM/ODM services from design to mass production.",
+          "bullets": ["In-house R&D and 8 production lines", "Strict QC with 100% aging test", "OEM/ODM branding, packaging and firmware support"],
+          "imagePosition": "left",
+          "imagePc": "",
+          "imageMobile": ""
+        }
+      },
+      {
+        "id": "about_cta",
+        "type": "ctaForm",
+        "visible": true,
+        "settings": {
+          "title": "Contact Our Team",
+          "headingTag": "h2",
+          "headingSize": "lg",
+          "subtitle": "Tell us about your project.",
+          "submitText": "Send Inquiry",
+          "successText": "Thank you! We will contact you shortly.",
+          "fields": ["Name", "Email", "Phone", "Message"],
+          "imagePc": "",
+          "imageMobile": ""
+        }
+      }
+    ]
+  },
+  "contact": {
+    "label": "Contact",
+    "global": {
+      "seoTitle": "Contact Us | Get a Quote",
+      "seoDescription": "Contact our sales team for OEM/ODM quotations, samples and partnership inquiries. Reply within 24 hours.",
+      "seoKeywords": "contact earbuds manufacturer, get a quote, OEM inquiry",
+      "ogImage": "",
+      "lang": "en"
+    },
+    "blocks": [
+      {
+        "id": "contact_hero",
+        "type": "heroCarousel",
+        "visible": true,
+        "settings": {
+          "autoplay": false,
+          "interval": 5,
+          "slides": [
+            {
+              "heading": "Get in Touch",
+              "headingTag": "h1",
+              "headingSize": "xl",
+              "subtitle": "Send us your requirements and we will reply within 24 hours.",
+              "ctaText": "",
+              "ctaLink": "",
+              "align": "left",
+              "imagePc": "",
+              "imageMobile": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "contact_form",
+        "type": "ctaForm",
+        "visible": true,
+        "settings": {
+          "title": "Send an Inquiry",
+          "headingTag": "h2",
+          "headingSize": "lg",
+          "subtitle": "Name, email, target quantity and any custom requirements.",
+          "submitText": "Send Inquiry",
+          "successText": "Thank you! We will contact you shortly.",
+          "fields": ["Name", "Email", "Phone", "Message"],
+          "imagePc": "",
+          "imageMobile": ""
+        }
+      }
+    ]
+  }
+}

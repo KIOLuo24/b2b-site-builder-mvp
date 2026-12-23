@@ -1,0 +1,86 @@
+/* 受控样式系统：排版只允许选预设档位，配色只允许选主题色变量。
+   禁止在表单里放开任意自由 CSS。所有块组件只使用这里的变量与档位类。 */
+
+:root {
+  /* 主题色板（档位，表单只能选档位名，不填自由色值） */
+  --theme-ocean-primary: #0b5cad;
+  --theme-ocean-accent: #f59e0b;
+  --theme-ocean-bg: #f4f8fc;
+  --theme-ocean-surface: #ffffff;
+  --theme-ocean-text: #142235;
+
+  --theme-emerald-primary: #0f766e;
+  --theme-emerald-accent: #d97706;
+  --theme-emerald-bg: #f2faf8;
+  --theme-emerald-surface: #ffffff;
+  --theme-emerald-text: #13312e;
+
+  --theme-slate-primary: #334155;
+  --theme-slate-accent: #0284c7;
+  --theme-slate-bg: #f8fafc;
+  --theme-slate-surface: #ffffff;
+  --theme-slate-text: #1e293b;
+
+  /* 当前生效主题（由 data-theme 覆盖） */
+  --color-primary: var(--theme-ocean-primary);
+  --color-accent: var(--theme-ocean-accent);
+  --color-bg: var(--theme-ocean-bg);
+  --color-surface: var(--theme-ocean-surface);
+  --color-text: var(--theme-ocean-text);
+  --color-muted: #64748b;
+  --color-border: #e2e8f0;
+
+  /* 字号档位（标题只能选这些档位） */
+  --fs-display: clamp(2.4rem, 5vw, 4rem);
+  --fs-xl: clamp(2rem, 4vw, 3.2rem);
+  --fs-lg: clamp(1.6rem, 3vw, 2.4rem);
+  --fs-md: clamp(1.25rem, 2vw, 1.75rem);
+  --fs-sm: 1.05rem;
+
+  /* 间距与圆角 */
+  --space-section: 72px;
+  --radius: 12px;
+  --container: 1160px;
+}
+
+[data-theme='ocean'] {
+  --color-primary: var(--theme-ocean-primary);
+  --color-accent: var(--theme-ocean-accent);
+  --color-bg: var(--theme-ocean-bg);
+  --color-surface: var(--theme-ocean-surface);
+  --color-text: var(--theme-ocean-text);
+}
+[data-theme='emerald'] {
+  --color-primary: var(--theme-emerald-primary);
+  --color-accent: var(--theme-emerald-accent);
+  --color-bg: var(--theme-emerald-bg);
+  --color-surface: var(--theme-emerald-surface);
+  --color-text: var(--theme-emerald-text);
+}
+[data-theme='slate'] {
+  --color-primary: var(--theme-slate-primary);
+  --color-accent: var(--theme-slate-accent);
+  --color-bg: var(--theme-slate-bg);
+  --color-surface: var(--theme-slate-surface);
+  --color-text: var(--theme-slate-text);
+}
+
+/* 字号档位类 */
+.fs-display { font-size: var(--fs-display); }
+.fs-xl { font-size: var(--fs-xl); }
+.fs-lg { font-size: var(--fs-lg); }
+.fs-md { font-size: var(--fs-md); }
+.fs-sm { font-size: var(--fs-sm); }
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+body { color: var(--color-text); background: var(--color-bg); }
+
+.b2b-container { max-width: var(--container); margin: 0 auto; padding: 0 24px; }
+.b2b-section { padding: var(--space-section) 0; }
+.b2b-btn {
+  display: inline-block; background: var(--color-accent); color: #fff;
+  border: 0; border-radius: 6px; padding: 12px 26px; font-size: 1rem;
+  font-weight: 600; text-decoration: none; cursor: pointer;
+}
+.b2b-btn:hover { filter: brightness(1.06); }

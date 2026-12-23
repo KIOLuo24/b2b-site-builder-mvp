@@ -1,0 +1,265 @@
+{
+  "version": 1,
+  "description": "建站装修 MVP 协议唯一真源。前后端/三端围绕此结构读写。样式受控：只允许选择预设档位与主题色变量，禁止自由 CSS。",
+  "enums": {
+    "headingTag": [
+      { "value": "h1", "label": "H1（主标题）" },
+      { "value": "h2", "label": "H2（二级标题）" },
+      { "value": "h3", "label": "H3（三级标题）" }
+    ],
+    "fontSize": [
+      { "value": "display", "label": "展示级 (Display)" },
+      { "value": "xl", "label": "特大 (XL)" },
+      { "value": "lg", "label": "大 (LG)" },
+      { "value": "md", "label": "中 (MD)" },
+      { "value": "sm", "label": "小 (SM)" }
+    ],
+    "theme": [
+      { "value": "ocean", "label": "海洋蓝 (Ocean)" },
+      { "value": "emerald", "label": "翡翠绿 (Emerald)" },
+      { "value": "slate", "label": "石板灰 (Slate)" }
+    ],
+    "align": [
+      { "value": "left", "label": "左对齐" },
+      { "value": "center", "label": "居中" },
+      { "value": "right", "label": "右对齐" }
+    ]
+  },
+  "global": {
+    "label": "站点全局设置",
+    "groups": [
+      { "key": "site", "label": "站点信息", "scope": "site" },
+      { "key": "navigation", "label": "导航与页脚", "scope": "site" },
+      { "key": "seo", "label": "本页 SEO 配置", "scope": "page" }
+    ],
+    "fields": [
+      { "key": "brand", "label": "品牌名称", "type": "text", "group": "site", "default": "Shenzhen Smart Tech" },
+      { "key": "theme", "label": "主题色档位", "type": "select", "optionsKey": "theme", "group": "site", "default": "ocean" },
+      { "key": "logoPc", "label": "PC 端 Logo 图", "type": "image", "slot": "pc", "group": "site", "default": "", "hint": "留空则显示品牌文字" },
+      { "key": "logoMobile", "label": "移动端 Logo 图", "type": "image", "slot": "mobile", "group": "site", "default": "" },
+      { "key": "favicon", "label": "站点图标 (Favicon)", "type": "image", "group": "site", "default": "" },
+
+      { "key": "showHeader", "label": "显示页头导航", "type": "boolean", "group": "navigation", "default": true },
+      { "key": "showFooter", "label": "显示页脚", "type": "boolean", "group": "navigation", "default": true },
+      {
+        "key": "navLinks",
+        "label": "页头导航菜单",
+        "type": "array",
+        "group": "navigation",
+        "itemLabel": "菜单",
+        "fields": [
+          { "key": "text", "label": "文字", "type": "text", "default": "Products" },
+          { "key": "link", "label": "链接", "type": "text", "default": "#products", "hint": "锚点或完整 URL" }
+        ]
+      },
+      { "key": "headerCtaText", "label": "导航右侧按钮文字", "type": "text", "group": "navigation", "default": "Get a Quote" },
+      { "key": "headerCtaLink", "label": "导航右侧按钮链接", "type": "text", "group": "navigation", "default": "#contact" },
+      { "key": "whatsapp", "label": "WhatsApp 号码(含区号)", "type": "text", "group": "navigation", "default": "", "hint": "留空则不显示悬浮按钮" },
+      { "key": "footerText", "label": "页脚简介", "type": "textarea", "group": "navigation", "default": "" },
+      {
+        "key": "footerLinks",
+        "label": "页脚链接",
+        "type": "array",
+        "group": "navigation",
+        "itemLabel": "链接",
+        "fields": [
+          { "key": "text", "label": "文字", "type": "text", "default": "About Us" },
+          { "key": "link", "label": "链接", "type": "text", "default": "#about" }
+        ]
+      },
+      { "key": "copyright", "label": "版权文字", "type": "text", "group": "navigation", "default": "All rights reserved." },
+
+      { "key": "seoTitle", "label": "SEO 标题 (<title>)", "type": "text", "group": "seo", "default": "" },
+      { "key": "seoDescription", "label": "SEO 描述 (meta description)", "type": "textarea", "group": "seo", "default": "" },
+      { "key": "seoKeywords", "label": "SEO 关键词 (meta keywords)", "type": "text", "group": "seo", "default": "" },
+      { "key": "ogImage", "label": "社交分享图 (og:image)", "type": "image", "group": "seo", "default": "" },
+      { "key": "lang", "label": "页面语言 (<html lang>)", "type": "select", "group": "seo", "options": [
+        { "value": "en", "label": "English (en)" },
+        { "value": "zh-CN", "label": "简体中文 (zh-CN)" },
+        { "value": "es", "label": "Español (es)" },
+        { "value": "de", "label": "Deutsch (de)" },
+        { "value": "fr", "label": "Français (fr)" }
+      ], "default": "en" }
+    ]
+  },
+  "modules": {
+    "heroCarousel": {
+      "label": "轮播横幅",
+      "description": "多帧自动轮播，支持 PC / 移动端双图 <picture> 与动态标题标签、字号档位。",
+      "fields": [
+        { "key": "autoplay", "label": "自动切换", "type": "boolean", "default": true },
+        { "key": "interval", "label": "切换间隔(秒)", "type": "number", "default": 5 },
+        {
+          "key": "slides",
+          "label": "轮播帧",
+          "type": "array",
+          "itemLabel": "帧",
+          "fields": [
+            { "key": "heading", "label": "标题文字", "type": "text", "default": "Professional Manufacturer" },
+            { "key": "headingTag", "label": "标题标签", "type": "select", "optionsKey": "headingTag", "default": "h1" },
+            { "key": "headingSize", "label": "标题字号档位", "type": "select", "optionsKey": "fontSize", "default": "display" },
+            { "key": "subtitle", "label": "副标题", "type": "textarea", "default": "" },
+            { "key": "ctaText", "label": "按钮文字", "type": "text", "default": "Get a Quote" },
+            { "key": "ctaLink", "label": "按钮链接", "type": "text", "default": "#contact" },
+            { "key": "align", "label": "文字对齐", "type": "select", "optionsKey": "align", "default": "left" },
+            { "key": "imagePc", "label": "PC 背景图", "type": "image", "slot": "pc", "default": "" },
+            { "key": "imageMobile", "label": "移动端背景图", "type": "image", "slot": "mobile", "default": "" }
+          ]
+        }
+      ]
+    },
+    "factsGrid": {
+      "label": "数据亮点",
+      "description": "数字统计网格，展示工厂实力、认证、交期等关键数据。",
+      "fields": [
+        { "key": "title", "label": "区块标题", "type": "text", "default": "Why Choose Us" },
+        { "key": "headingTag", "label": "标题标签", "type": "select", "optionsKey": "headingTag", "default": "h2" },
+        { "key": "headingSize", "label": "标题字号档位", "type": "select", "optionsKey": "fontSize", "default": "lg" },
+        {
+          "key": "items",
+          "label": "数据项",
+          "type": "array",
+          "itemLabel": "数据",
+          "fields": [
+            { "key": "value", "label": "数值", "type": "text", "default": "15+" },
+            { "key": "label", "label": "说明", "type": "text", "default": "Years Experience" }
+          ]
+        }
+      ]
+    },
+    "aboutSplit": {
+      "label": "图文分栏",
+      "description": "左图右文或左文右图，支持 PC / 移动端双图 <picture> 与要点列表。",
+      "fields": [
+        { "key": "title", "label": "区块标题", "type": "text", "default": "About Our Factory" },
+        { "key": "headingTag", "label": "标题标签", "type": "select", "optionsKey": "headingTag", "default": "h2" },
+        { "key": "headingSize", "label": "标题字号档位", "type": "select", "optionsKey": "fontSize", "default": "lg" },
+        { "key": "body", "label": "正文", "type": "textarea", "default": "" },
+        { "key": "bullets", "label": "要点列表", "type": "stringArray", "default": [] },
+        { "key": "imagePosition", "label": "图片位置", "type": "select", "options": [
+          { "value": "left", "label": "图在左" },
+          { "value": "right", "label": "图在右" }
+        ], "default": "left" },
+        { "key": "imagePc", "label": "PC 图片", "type": "image", "slot": "pc", "default": "" },
+        { "key": "imageMobile", "label": "移动端图片", "type": "image", "slot": "mobile", "default": "" }
+      ]
+    },
+    "servicesGrid": {
+      "label": "服务/产品网格",
+      "description": "服务或产品卡片网格，每张卡可配 PC / 移动端双图与按钮。",
+      "fields": [
+        { "key": "title", "label": "区块标题", "type": "text", "default": "Our Products" },
+        { "key": "headingTag", "label": "标题标签", "type": "select", "optionsKey": "headingTag", "default": "h2" },
+        { "key": "headingSize", "label": "标题字号档位", "type": "select", "optionsKey": "fontSize", "default": "lg" },
+        {
+          "key": "items",
+          "label": "卡片",
+          "type": "array",
+          "itemLabel": "卡片",
+          "fields": [
+            { "key": "title", "label": "名称", "type": "text", "default": "Product" },
+            { "key": "desc", "label": "描述", "type": "textarea", "default": "" },
+            { "key": "buttonText", "label": "按钮文字", "type": "text", "default": "Get a Quote" },
+            { "key": "buttonLink", "label": "按钮链接", "type": "text", "default": "#contact" },
+            { "key": "imagePc", "label": "PC 图片", "type": "image", "slot": "pc", "default": "" },
+            { "key": "imageMobile", "label": "移动端图片", "type": "image", "slot": "mobile", "default": "" }
+          ]
+        }
+      ]
+    },
+    "ctaForm": {
+      "label": "CTA 询盘表单",
+      "description": "行动号召区块 + 询盘表单（姓名/邮箱/电话/留言），支持 PC / 移动端双背景图。MVP 仅前端演示提交，不接后端。",
+      "fields": [
+        { "key": "title", "label": "区块标题", "type": "text", "default": "Get a Quote" },
+        { "key": "headingTag", "label": "标题标签", "type": "select", "optionsKey": "headingTag", "default": "h2" },
+        { "key": "headingSize", "label": "标题字号档位", "type": "select", "optionsKey": "fontSize", "default": "lg" },
+        { "key": "subtitle", "label": "副标题", "type": "textarea", "default": "Tell us your requirements and we will reply within 24 hours." },
+        { "key": "submitText", "label": "提交按钮文字", "type": "text", "default": "Send Inquiry" },
+        { "key": "successText", "label": "提交成功提示", "type": "text", "default": "Thank you! We will contact you shortly." },
+        { "key": "fields", "label": "表单字段", "type": "stringArray", "default": ["Name", "Email", "Phone", "Message"] },
+        { "key": "imagePc", "label": "PC 背景图", "type": "image", "slot": "pc", "default": "" },
+        { "key": "imageMobile", "label": "移动端背景图", "type": "image", "slot": "mobile", "default": "" }
+      ]
+    },
+    "processSteps": {
+      "label": "服务流程",
+      "description": "有序步骤条（如 询盘→打样→生产→出货），原生 Vue 状态控制，无第三方插件。",
+      "fields": [
+        { "key": "title", "label": "区块标题", "type": "text", "default": "How We Work" },
+        { "key": "headingTag", "label": "标题标签", "type": "select", "optionsKey": "headingTag", "default": "h2" },
+        { "key": "headingSize", "label": "标题字号档位", "type": "select", "optionsKey": "fontSize", "default": "lg" },
+        {
+          "key": "steps",
+          "label": "流程步骤",
+          "type": "array",
+          "itemLabel": "步骤",
+          "fields": [
+            { "key": "title", "label": "步骤名称", "type": "text", "default": "Inquiry" },
+            { "key": "desc", "label": "步骤说明", "type": "textarea", "default": "" }
+          ]
+        }
+      ]
+    },
+    "faqAccordion": {
+      "label": "FAQ 问答",
+      "description": "常见问题手风琴，原生 Vue 状态控制展开/收起，不引入 jQuery 等 DOM 插件。",
+      "fields": [
+        { "key": "title", "label": "区块标题", "type": "text", "default": "Frequently Asked Questions" },
+        { "key": "headingTag", "label": "标题标签", "type": "select", "optionsKey": "headingTag", "default": "h2" },
+        { "key": "headingSize", "label": "标题字号档位", "type": "select", "optionsKey": "fontSize", "default": "lg" },
+        {
+          "key": "items",
+          "label": "问答",
+          "type": "array",
+          "itemLabel": "问答",
+          "fields": [
+            { "key": "q", "label": "问题", "type": "text", "default": "What is your MOQ?" },
+            { "key": "a", "label": "回答", "type": "textarea", "default": "" }
+          ]
+        }
+      ]
+    },
+    "testimonials": {
+      "label": "客户评价",
+      "description": "买家评价卡片网格，展示客户反馈、公司名与国家。",
+      "fields": [
+        { "key": "title", "label": "区块标题", "type": "text", "default": "What Our Clients Say" },
+        { "key": "headingTag", "label": "标题标签", "type": "select", "optionsKey": "headingTag", "default": "h2" },
+        { "key": "headingSize", "label": "标题字号档位", "type": "select", "optionsKey": "fontSize", "default": "lg" },
+        {
+          "key": "items",
+          "label": "评价",
+          "type": "array",
+          "itemLabel": "评价",
+          "fields": [
+            { "key": "quote", "label": "评价内容", "type": "textarea", "default": "" },
+            { "key": "author", "label": "客户姓名", "type": "text", "default": "" },
+            { "key": "company", "label": "公司/国家", "type": "text", "default": "" }
+          ]
+        }
+      ]
+    },
+    "logoStrip": {
+      "label": "认证/合作品牌条",
+      "description": "认证标识或合作品牌横排展示，支持 PC / 移动端双图槽位。",
+      "fields": [
+        { "key": "title", "label": "区块标题", "type": "text", "default": "Certifications & Partners" },
+        { "key": "headingTag", "label": "标题标签", "type": "select", "optionsKey": "headingTag", "default": "h3" },
+        { "key": "headingSize", "label": "标题字号档位", "type": "select", "optionsKey": "fontSize", "default": "md" },
+        {
+          "key": "items",
+          "label": "标识/品牌",
+          "type": "array",
+          "itemLabel": "标识",
+          "fields": [
+            { "key": "name", "label": "名称", "type": "text", "default": "CE" },
+            { "key": "imagePc", "label": "PC 图片", "type": "image", "slot": "pc", "default": "" },
+            { "key": "imageMobile", "label": "移动端图片", "type": "image", "slot": "mobile", "default": "" }
+          ]
+        }
+      ]
+    }
+  },
+  "attribution": "HTML Codex"
+}
