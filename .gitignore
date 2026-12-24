@@ -5,3 +5,4 @@ dev.log
 .DS_Store
 .env
 .env.local
+.wrangler
